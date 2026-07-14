@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "2X Sweep",
+    "slug": "2x-sweep",
+    "version": "1.0.0",
+    "scheme": "twoxsweep",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#0B0D10",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.twoxsweep.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.twoxsweep.app"
+    },
+    "plugins": ["expo-router"]
+  }
+}
